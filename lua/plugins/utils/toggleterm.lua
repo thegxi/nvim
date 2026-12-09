@@ -21,6 +21,11 @@ return {
 				height = 20,
 				width = 80,
 			},
+			-- Esc 退出终端模式只对 toggleterm 自己的终端生效（buffer 级映射），
+			-- 避免全局映射拦截 lazygit 等插件浮窗终端里的按键
+			on_open = function(term)
+				vim.keymap.set("t", "<Esc>", "<C-\\><C-n>", { buffer = term.bufnr })
+			end,
 		})
 	end,
 	keys = {
@@ -43,12 +48,6 @@ return {
 			"<leader>tf",
 			"<cmd>ToggleTerm direction=float<cr>",
 			desc = "切换浮动终端窗口",
-		},
-		{
-			"<Esc>",
-			mode = "t",
-			"<C-\\><C-n>",
-			desc = "终端退到Normal模式",
 		},
 	},
 }

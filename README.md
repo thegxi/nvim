@@ -17,7 +17,7 @@
 | 类别 | 说明 |
 | ---- | ---- |
 | 🎨 主题系统 | 15 个主题系列（tokyonight / catppuccin / kanagawa / nightfox / rose-pine / monokai-pro 等），`:ThemeSwitch` 命令 + Telescope 选择器切换，选择结果持久化，下次启动自动恢复 |
-| 🧠 LSP 支持 | Mason 自动安装 13 个预置 LSP 服务器；内联提示 (inlay hints)；诊断图标与浮窗；代码跳转/重命名/引用/调用图 |
+| 🧠 LSP 支持 | Mason 自动安装 14 个预置 LSP 服务器（含 Vue）；内联提示 (inlay hints)；诊断图标与浮窗；代码跳转/重命名/引用/调用图 |
 | ✍️ 格式化 | 保存时自动格式化（conform.nvim），支持 C/C++、Rust、Lua、Python、JS/TS、Web、Markdown、YAML、TOML、Typst 等，LSP 格式化被禁用以避免冲突 |
 | 💡 补全 | blink.cmp（super-tab 键位），支持 LSP / 缓冲区 / 路径 / 代码片段（friendly-snippets） |
 | 🔍 查找 | Telescope + fzf-native 模糊搜索：文件、缓冲区、全局搜索、历史文件、项目切换、快捷键/帮助查询 |
